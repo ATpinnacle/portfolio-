@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aditya Tiwari | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Custom Cursor elements -->
+    <div class="custom-cursor" id="cursor"></div>
+    <div class="custom-cursor-follower" id="cursor-follower"></div>
+
+    <!-- Glowing Background Accents -->
+    <div class="bg-glow"></div>
+    <div class="bg-glow-bottom"></div>
+
+    <!-- Sidebar Scroll Progress HUD -->
+    <nav class="scroll-hud">
+        <a href="#hero" class="hud-item active" id="hud-hero">
+            <div class="hud-dot"></div>
+            <div class="hud-label">Home</div>
+        </a>
+        <a href="#por" class="hud-item" id="hud-por">
+            <div class="hud-dot"></div>
+            <div class="hud-label">Leadership</div>
+        </a>
+        <a href="#experience" class="hud-item" id="hud-experience">
+            <div class="hud-dot"></div>
+            <div class="hud-label">Experience</div>
+        </a>
+        <a href="#projects" class="hud-item" id="hud-projects">
+            <div class="hud-dot"></div>
+            <div class="hud-label">Projects</div>
+        </a>
+        <a href="#skills" class="hud-item" id="hud-skills">
+            <div class="hud-dot"></div>
+            <div class="hud-label">Skills</div>
+        </a>
+        <a href="#contact" class="hud-item" id="hud-contact">
+            <div class="hud-dot"></div>
+            <div class="hud-label">Contact</div>
+        </a>
+    </nav>
+
+    <!-- Top Navigation Bar -->
+    <header class="navbar">
+        <a href="#hero" class="nav-logo">ADITYA<span>TIWARI</span></a>
+        <nav class="nav-links">
+            <a href="#por" class="nav-link">Leadership</a>
+            <a href="#experience" class="nav-link">Experience</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+    </header>
+
+    <!-- 1. Hero Section -->
+    <section class="section" id="hero" style="min-height: 90vh; display: flex; align-items: center; border-bottom: 1px solid var(--border-color);">
+        <div class="hero-container">
+            <div class="hero-left">
+                <span class="section-tag">Welcome to my space</span>
+                <h1>Hi, I'm <span>Aditya Tiwari</span></h1>
+                <p>Final-year Engineering Physics student passionate about data analytics and business strategy, with a strong analytical mindset and a keen interest in solving real-world business problems through data-driven decision-making.</p>
+                <div class="hero-cta">
+                    <a href="#contact" class="btn-primary">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="profile-frame">
+                    <img src="images/aditya.png" alt="Aditya Tiwari profile photo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Positions of Responsibility (Major Focus: GTS & Drone Show) -->
+    <section class="section" id="por">
+        <span class="section-tag">Impact & Governance</span>
+        <h2 class="section-heading">Positions of Responsibility</h2>
+        
+        <div class="por-grid">
+            <!-- GTS Card (Highlighted) -->
+            <div class="por-card main-highlight">
+                <div class="por-role">General Technical Secretary</div>
+                <div class="por-org">Technical Council, Delhi Technological University (DTU)</div>
+                <ul class="por-details">
+                    <li>Governed the Technical Council, leading 25+ technical societies and overseeing 70+ university-wide events.</li>
+                    <li><strong>Spearheaded and executed DTU's first-ever synchronized swarm drone show</strong> featuring 120+ drones as part of the annual techfest INVICTUS, setting a new benchmark for technological showcases.</li>
+                    <li>Coordinated cross-functional teams to streamline approvals and event execution workflows.</li>
+                </ul>
+            </div>
+
+            <!-- Joint Secretary Card -->
+            <div class="por-card" style="display: flex; flex-direction: column; justify-content: space-between;">
+                <div>
+                    <div class="por-role">Joint Secretary</div>
+                    <div class="por-org">IEEE DTU</div>
+                    <ul class="por-details">
+                        <li>Provided strategic leadership and administrative oversight for IEEE DTU.</li>
+                        <li>Conducted and managed several flagship university events, including <strong>Vihaan 9.0, Project WIEVEK 3.0, IEEE Day,</strong> and <strong>Bootstrap</strong>.</li>
+                        <li>Fostered community engagement, mentoring junior members, and driving cross-functional collaboration.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Experience Section -->
+    <section class="section" id="experience">
+        <span class="section-tag">Professional Journey</span>
+        <h2 class="section-heading">Work Experience</h2>
+        
+        <div class="timeline-container">
+            <!-- ProMunch Entry -->
+            <div class="timeline-entry">
+                <div class="timeline-marker"></div>
+                <div class="timeline-header-row">
+                    <div>
+                        <div class="timeline-title">Founder's Office Intern</div>
+                        <div class="brand-badge badge-promunch">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" style="margin-right:2px;"><path d="M12 2L2 7l10 5 10-5-10-5z"></path></svg>
+                            ProMunch
+                        </div>
+                    </div>
+                    <div class="timeline-date">Current</div>
+                </div>
+                <div class="timeline-desc">
+                    <p style="margin-bottom: 0.5rem;">Working closely with the founder on core scaling initiatives, operations, and launch strategies for the high-protein plant-based snack brand.</p>
+                    <div class="edamame-presentation">
+                        <div>
+                            <strong style="color: var(--warning); font-size: 0.85rem;">New Product Launch: Roasted Edamame Seeds</strong>
+                            <p style="font-size: 0.8rem; color: var(--text-secondary); margin-top: 0.25rem;">Developing strategies to scale the brand's healthy high-protein roasted edamame seeds line, building out targeted marketing and customer acquisition flows.</p>
+                        </div>
+                        <img src="images/edamame.png" alt="Roasted Edamame Seeds mascot" class="edamame-img">
+                    </div>
+                </div>
+            </div>
+
+            <!-- IIM Calcutta Entry -->
+            <div class="timeline-entry">
+                <div class="timeline-marker"></div>
+                <div class="timeline-header-row">
+                    <div>
+                        <div class="timeline-title">Research Intern</div>
+                        <div class="brand-badge badge-iimc">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" style="margin-right:2px;"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v4l3 3"></path></svg>
+                            Indian Institute of Management (IIM), Calcutta
+                        </div>
+                    </div>
+                    <div class="timeline-date">Jul - Sept 2025</div>
+                </div>
+                <div class="timeline-desc">
+                    <p>Conducted a qualitative research study titled <strong>"Adoption and Trust in Digital Payment Apps among People with Less Education and Income"</strong>.</p>
+                    <p style="margin-top:0.5rem;">Managed end-to-end data collection (20+ structured interviews), quantitative and qualitative data analysis, and detailed research documentation to formulate strategic recommendations for payment providers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Projects Section -->
+    <section class="section" id="projects">
+        <span class="section-tag">Analytical Works</span>
+        <h2 class="section-heading">Academic Projects</h2>
+        
+        <div class="project-showcase">
+            <!-- Active Project -->
+            <div class="project-card">
+                <div class="project-title">Marketing Analytics Dashboard</div>
+                <div class="project-tags">
+                    <span class="project-tag">Power BI</span>
+                    <span class="project-tag">Python</span>
+                    <span class="project-tag">SQL</span>
+                    <span class="project-tag">Sentiment Analysis</span>
+                </div>
+                <div class="project-desc">
+                    Built an interactive analytics dashboard for an online retailer, analyzing 4,000+ customer records to uncover trends in engagement. Leveraged SQL to clean, transform, and structure 9,000+ data points. Applied Python-based review sentiment mining (using nltk, pyodbc) on 1,000+ reviews, and deployed dynamic dashboards in Power BI.
+                </div>
+                <a href="https://github.com/ATpinnacle/Marketing-Analytics-Dashboard" class="project-link" target="_blank">
+                    View on GitHub ➔
+                </a>
+            </div>
+
+            <!-- Coming Soon Card -->
+            <div class="project-card coming-soon">
+                <div class="project-title" style="color: var(--text-muted);">More Projects</div>
+                <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.5rem;">Currently building and documenting portfolio projects.</p>
+                <span class="lang-badge" style="background: transparent; border-color: var(--border-color); color: var(--text-muted);">Coming Soon</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Skills Section -->
+    <section class="section" id="skills">
+        <span class="section-tag">Capabilities</span>
+        <h2 class="section-heading">Technical & Soft Skills</h2>
+        
+        <div class="skills-tab-bar">
+            <button class="skills-tab active" onclick="switchSkillTab('languages', this)">Languages</button>
+            <button class="skills-tab" onclick="switchSkillTab('tools', this)">Tools & Systems</button>
+            <button class="skills-tab" onclick="switchSkillTab('soft', this)">Soft Skills</button>
+        </div>
+        
+        <div class="skills-grid" id="skills-container">
+            <!-- Loaded dynamically via JS -->
+        </div>
+    </section>
+
+    <!-- 6. Contact Section -->
+    <section class="section" id="contact">
+        <span class="section-tag">Let's Connect</span>
+        <h2 class="section-heading" style="text-align: center;">Contact Me</h2>
+        
+        <div class="contact-container">
+            <div class="contact-details-grid" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin-bottom: 2rem; font-size: 0.85rem;">
+                <a href="tel:+919971853570" class="btn-secondary" style="display: flex; align-items: center; gap: 0.5rem; text-decoration: none; padding: 0.5rem 1rem;">
+                    📞 +91 9971853570
+                </a>
+                <a href="https://www.linkedin.com/in/aditya-tiwari-784517279/" target="_blank" class="btn-secondary" style="display: flex; align-items: center; gap: 0.5rem; text-decoration: none; padding: 0.5rem 1rem;">
+                    💼 LinkedIn
+                </a>
+                <a href="mailto:adityatiwari01520@gmail.com" class="btn-secondary" id="email-me-btn" style="display: flex; align-items: center; gap: 0.5rem; text-decoration: none; padding: 0.5rem 1rem;">
+                    ✉️ Email
+                </a>
+            </div>
+            <form class="contact-form" id="portfolio-contact-form" style="display: none;"></form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Aditya Tiwari. Built with minimal aesthetics and micro-interactions.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
